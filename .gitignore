@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Docker
+volumes/
+
+# VS Code
+.vscode/
+
+# Data files
+*.parquet
+*.csv
+*.json
